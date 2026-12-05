@@ -1,0 +1,4 @@
+Product,Category,Quantity,UnitPrice,Revenue
+Pen,Stationery,10,5.0,50.0
+Book,Books,5,10.0,50.0
+Pencil,Stationery,5,10.0,50.0
